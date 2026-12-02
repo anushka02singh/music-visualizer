@@ -18,9 +18,4 @@ npm install
 npm run dev
 ```
 
-## Deploy to GitHub Pages
-1. Push this repo to GitHub (branch `main`).
-2. Settings → Pages → Source: **GitHub Actions**.
-3. The included workflow (`.github/workflows/deploy.yml`) builds a static export and publishes it.
-
 The microphone needs HTTPS, which GitHub Pages provides.
